@@ -1,0 +1,7 @@
+:root {
+       --primary-color: #2563eb;    /* Main blue color */
+       --secondary-color: #7c3aed;  /* Purple accent */
+       --dark-color: #1e293b;       /* Dark text */
+       --light-color: #f8fafc;      /* Background */
+       --gray-color: #64748b;       /* Secondary text */
+   }
